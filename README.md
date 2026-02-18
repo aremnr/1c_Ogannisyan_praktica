@@ -1,0 +1,1 @@
+# 1c_Ogannisyan_praktica
